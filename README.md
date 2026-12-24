@@ -139,6 +139,7 @@ npm run test:chromium    # Run on Chromium only (Chrome)
 npm run test:smoke       # Run smoke tests (@smoke tag)
 npm run test:regression  # Run regression tests (@regression tag)
 npm run test:api         # Run API tests (@api tag)
+npm run test:ci          # Everything that needs no local Ollama (what the CI runs)
 ```
 
 ### View test report
@@ -285,10 +286,10 @@ Create a `.env` file (use `.env.example` as a template) to configure:
 ## CI/CD
 
 The project includes a GitHub Actions workflow (`.github/workflows/ci.yml`) that:
-- Runs tests on multiple browsers
+- Runs the tests in Chromium, except those tagged `@ollama`, which need a local model
 - Executes linter checks
 - Uploads test results and reports as artifacts
-- Publishes HTML reports to GitHub Pages
+- Publishes HTML reports to GitHub Pages when the repository variable `PUBLISH_REPORT` is `true`
 
 ## Best Practices Implemented
 

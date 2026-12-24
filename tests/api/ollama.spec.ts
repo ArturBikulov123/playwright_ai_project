@@ -10,7 +10,7 @@ import { logger } from '../../utils/logger'
 import { getErrorMessage } from '../../utils/common-helpers'
 import { envConfig } from '../../config/env.config'
 
-test.describe('Ollama API Tests', () => {
+test.describe('Ollama API Tests', { tag: '@ollama' }, () => {
   test('should connect to Ollama API and list available models @api', async ({ request }) => {
     logger.step('Testing Ollama API connection')
 

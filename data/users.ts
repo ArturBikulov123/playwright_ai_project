@@ -25,12 +25,12 @@ export const USERS = {
     username: getEnvCredential('TEST_USER_STANDARD_USERNAME', 'standard_user'),
     password: getEnvCredential('TEST_USER_STANDARD_PASSWORD', 'secret_sauce'),
     description: 'Standard user with full access',
-  } as User,
+  },
   LOCKED_OUT: {
     username: getEnvCredential('TEST_USER_LOCKED_OUT_USERNAME', 'locked_out_user'),
     password: getEnvCredential('TEST_USER_LOCKED_OUT_PASSWORD', 'secret_sauce'),
     description: 'User account that is locked out',
-  } as User,
+  },
 } as const
 
 export const INVALID_CREDENTIALS = {
@@ -38,7 +38,7 @@ export const INVALID_CREDENTIALS = {
     username: 'standard_user',
     password: 'wrong_password',
     description: 'Valid username with wrong password',
-  } as User,
+  },
 } as const
 
 /**
