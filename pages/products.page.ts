@@ -32,10 +32,11 @@ export class ProductsPage extends BasePage {
   }
 
   /**
-   * Open the shopping cart
+   * Open the shopping cart and wait until it is shown
    */
   async openCart(): Promise<void> {
     await this.getByDataTestId('shopping-cart-link').click()
+    await this.getByDataTestId('cart-contents-container').waitFor({ state: 'visible' })
   }
 
   /**

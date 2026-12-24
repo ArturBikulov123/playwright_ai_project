@@ -10,7 +10,7 @@ import { logger } from '../../utils/logger'
 import { getUser } from '../../data/users'
 import { envConfig } from '../../config/env.config'
 
-test.describe('Login with AI Locators Tests', () => {
+test.describe('Login with AI Locators Tests', { tag: '@ollama' }, () => {
   test('should login to SauceDemo using AI-verified locators @smoke', async ({
     request,
     page,
